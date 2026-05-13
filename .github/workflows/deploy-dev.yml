@@ -1,0 +1,11 @@
+name: Github Actions Demo
+run-name: ${{ github.actor }} is testing GitHib Actions
+on: [push]
+jobs:
+  explore-actions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repo code
+        uses: actions/checkout@v4
+      - name: run one line script
+        run: echo "The workflow is running!"
